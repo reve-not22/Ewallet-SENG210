@@ -1,12 +1,12 @@
+
 public class Wage {
 	String source;
 	double amount;
-	String Month;
-	
-	//should add contructor(s)
+	String month;
+
 	Wage(String source, double amount, String Month) {
 		this.source = source;
 		this.amount = amount;
-		this.Month = Month;
+		this.month = Month;
 	}
 }
